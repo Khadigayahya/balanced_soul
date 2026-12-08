@@ -233,6 +233,72 @@
   border-radius: 50px;
 }
 
+/* EMBEDDED AUDIO (SoundCloud) */
+.episode-audio {
+  width: 100%;
+  height: 166px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.episode-audio iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+.episode-audio-facade {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0 1.2rem;
+  border: 0;
+  cursor: pointer;
+  background: linear-gradient(135deg, var(--ink), var(--primary));
+}
+
+.episode-audio-facade:focus-visible { outline: 2px solid var(--accent-sky); outline-offset: 2px; }
+
+.episode-play-sm {
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+}
+
+.episode-audio-facade:hover .episode-play { transform: scale(1.08); }
+
+.episode-wave {
+  flex: 1;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.episode-wave span {
+  flex: 1;
+  background: rgba(255,255,255,0.55);
+  border-radius: 2px;
+  transition: background var(--transition-base);
+}
+
+.episode-audio-facade:hover .episode-wave span { background: rgba(255,255,255,0.8); }
+
+.episode-audio-label {
+  position: absolute;
+  bottom: 0.7rem;
+  right: 0.8rem;
+  color: #fff;
+  font-family: 'Tajawal', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 700;
+  background: rgba(0,0,0,0.25);
+  padding: 0.2rem 0.7rem;
+  border-radius: 50px;
+}
+
 .episode-link {
   align-self: flex-start;
   font-size: 0.85rem;

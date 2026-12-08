@@ -5,6 +5,8 @@ export interface Episode {
   title: string;
   desc: string;
   url: string;
+  /** رقم المقطع على ساوند كلاود لتشغيله داخل الموقع */
+  soundcloudId?: string;
   cta: string;
 }
 
@@ -35,21 +37,21 @@ export const AUDIO_SCHOLARS: ScholarBlock[] = [
     name: "الشيخ وجدان العلي",
     desc: "سلاسل في تجديد الإيمان وعصمة القرآن وبناء النفس",
     episodes: [
-      { icon: "🎧", num: "٠١", title: "عصمة القرآن — لابد من تجديد الإيمان في القلوب", desc: "كيف يعصمك القرآن ويجدد إيمانك — للشيخ وجدان العلي", url: "https://on.soundcloud.com/rhVEwkUczUTmojBaBL", cta: "استمع الآن ←" },
-      { icon: "🎧", num: "٠٢", title: "الافتقار إلى الله", desc: "حين يُدرك القلب فقره المطلق إلى الله — للشيخ وجدان العلي", url: "https://on.soundcloud.com/uPdcBzhqY7Vz7UVmKz", cta: "استمع الآن ←" },
-      { icon: "🎧", num: "٠٣", title: "مقام الحب وأثره الفريد في السير إلى الله", desc: "حين يملأ حب الله القلب يصبح كل شيء سهلاً — للشيخ وجدان العلي", url: "https://on.soundcloud.com/bb0SjlDkytLCihauly", cta: "استمع الآن ←" },
-      { icon: "🎧", num: "٠٤", title: "وقد يُقال لك ما أجمل عيبك", desc: "حين يكون عيبك نعمة لم تكتشفها بعد — للشيخ وجدان العلي", url: "https://on.soundcloud.com/pSkCARLh8FTVgrawDQ", cta: "استمع الآن ←" },
-      { icon: "🎧", num: "٠٥", title: "لا تغادر الطريق إلى الله وإن أخطأت", desc: "الخطأ لا يعني النهاية — كيف تبقى على الطريق مهما تعثّرت.", url: "https://m.soundcloud.com/o_kaem/26f7uuxstr7b", cta: "استمع الآن ←" },
-      { icon: "🎧", num: "٠٦", title: "مقطع هام عن الفتور", desc: "حين يتسلل الفتور إلى القلب — كيف تتعامل معه وتعود أقوى.", url: "https://on.soundcloud.com/TjCbULCQEmfLultVeJ", cta: "استمع الآن ←" },
+      { icon: "🎧", num: "٠١", title: "عصمة القرآن — لابد من تجديد الإيمان في القلوب", desc: "كيف يعصمك القرآن ويجدد إيمانك — للشيخ وجدان العلي", url: "https://on.soundcloud.com/rhVEwkUczUTmojBaBL", soundcloudId: "244817353", cta: "استمع الآن ←" },
+      { icon: "🎧", num: "٠٢", title: "الافتقار إلى الله", desc: "حين يُدرك القلب فقره المطلق إلى الله — للشيخ وجدان العلي", url: "https://on.soundcloud.com/uPdcBzhqY7Vz7UVmKz", soundcloudId: "282039698", cta: "استمع الآن ←" },
+      { icon: "🎧", num: "٠٣", title: "مقام الحب وأثره الفريد في السير إلى الله", desc: "حين يملأ حب الله القلب يصبح كل شيء سهلاً — للشيخ وجدان العلي", url: "https://on.soundcloud.com/bb0SjlDkytLCihauly", soundcloudId: "1452297007", cta: "استمع الآن ←" },
+      { icon: "🎧", num: "٠٤", title: "وقد يُقال لك ما أجمل عيبك", desc: "حين يكون عيبك نعمة لم تكتشفها بعد — للشيخ وجدان العلي", url: "https://on.soundcloud.com/pSkCARLh8FTVgrawDQ", soundcloudId: "211756508", cta: "استمع الآن ←" },
+      { icon: "🎧", num: "٠٥", title: "لا تغادر الطريق إلى الله وإن أخطأت", desc: "الخطأ لا يعني النهاية — كيف تبقى على الطريق مهما تعثّرت.", url: "https://m.soundcloud.com/o_kaem/26f7uuxstr7b", soundcloudId: "1099070593", cta: "استمع الآن ←" },
+      { icon: "🎧", num: "٠٦", title: "مقطع هام عن الفتور", desc: "حين يتسلل الفتور إلى القلب — كيف تتعامل معه وتعود أقوى.", url: "https://on.soundcloud.com/TjCbULCQEmfLultVeJ", soundcloudId: "278661127", cta: "استمع الآن ←" },
     ],
   },
   {
     name: "مقاطع مختارة",
     desc: "مقاطع صوتية ومرئية تلامس القلب وتُعيد توجيه البوصلة",
     episodes: [
-      { icon: "🎧", title: "وكيف أخاف", desc: "مقطع يُعيد للقلب الطمأنينة ويُذكّره بمن بيده كل شيء.", url: "https://on.soundcloud.com/43rGLqcmnunDPFWyW9", cta: "استمع الآن ←" },
-      { icon: "🎧", title: "سبق المفردون", desc: "حين يصبح الذكر روحاً تسري في العروق ونوراً يملأ القلب — اكتشف سر من سبقوا الناس بلا سلاح إلا بذكر الله.", url: "https://on.soundcloud.com/l9bzNeNtXLtewC7ZUE", cta: "استمع الآن ←" },
-      { icon: "🎧", title: "أهم عشر دقائق بعمرك كله", desc: "الشيخ سعيد الكملي — عشر دقائق قد تغير مسار حياتك كلها.", url: "https://on.soundcloud.com/KOyKb7ckxH2ZgNLnLs", cta: "استمع الآن ←" },
+      { icon: "🎧", title: "وكيف أخاف", desc: "مقطع يُعيد للقلب الطمأنينة ويُذكّره بمن بيده كل شيء.", url: "https://on.soundcloud.com/43rGLqcmnunDPFWyW9", soundcloudId: "1175114935", cta: "استمع الآن ←" },
+      { icon: "🎧", title: "سبق المفردون", desc: "حين يصبح الذكر روحاً تسري في العروق ونوراً يملأ القلب — اكتشف سر من سبقوا الناس بلا سلاح إلا بذكر الله.", url: "https://on.soundcloud.com/l9bzNeNtXLtewC7ZUE", soundcloudId: "484008129", cta: "استمع الآن ←" },
+      { icon: "🎧", title: "أهم عشر دقائق بعمرك كله", desc: "الشيخ سعيد الكملي — عشر دقائق قد تغير مسار حياتك كلها.", url: "https://on.soundcloud.com/KOyKb7ckxH2ZgNLnLs", soundcloudId: "766561315", cta: "استمع الآن ←" },
       { icon: "▶️", badge: "يوتيوب", title: "هل تشعر بالإرهاق النفسي؟", desc: "د. هيفاء يونس — رسالة لكل متعب نفسياً يبحث عن راحة القلب وتجديد الأمل بالله.", url: "https://youtu.be/9_pbx02hCcY", cta: "شاهد الآن ←" },
     ],
   },
